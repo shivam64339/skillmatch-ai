@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { GeminiCoach } from "./components/GeminiCoach";
 import { KeywordAnalyzer } from "./components/KeywordAnalyzer";
 import { OpportunityCard } from "./components/OpportunityCard";
 import { ProfileForm } from "./components/ProfileForm";
@@ -182,6 +183,8 @@ export default function App() {
         </section>
 
         <KeywordAnalyzer />
+
+        <GeminiCoach />
 
         <Tracker
           opportunities={SAMPLE_OPPORTUNITIES}

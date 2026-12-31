@@ -12,8 +12,9 @@ application is worth their time:
 
 It also includes an application tracker (Saved → Applied → Interview →
 Rejected) so students can manage their whole application pipeline in one
-place. Everything runs in the browser: no backend, no accounts, no API keys,
-and profile/tracker data is stored only in `localStorage`.
+place. It also includes a **Gemini Career Coach** powered by the Google
+Gemini API. Everything runs in the browser: no backend, no accounts, and
+profile/tracker data is stored only in `localStorage`.
 
 > **Sample data note:** the listings in this project are illustrative sample
 > data created for demonstration. Organisation names, stipends, prizes and
@@ -38,6 +39,7 @@ explanations, the keyword analyzer, and the application tracker._
 - **Resume keyword analyzer** — keyword coverage percentage, matched and
   missing keywords, and suggestions, modelled on how ATS keyword matching
   works but fully transparent.
+- **✨ Gemini Career Coach** — paste a job description and your resume text and the **Google Gemini API** (`gemini-2.5-flash`, `generativelanguage.googleapis.com` `generateContent`) explains in simple Hindi or English where you already fit, which skills you are missing, honest improvements to make before applying, and one project idea to close the biggest gap. It is explicitly instructed never to invent experience or suggest lying on a resume. Bring-your-own-key: your free Gemini API key (from aistudio.google.com/apikey) stays only in your browser's `localStorage` and goes directly to Google's Gemini endpoint; no key is bundled, and the rest of the app works fully without one.
 - **Application tracker** — Saved / Applied / Interview / Rejected pipeline
   with counts, filtering and `localStorage` persistence.
 - **Accessible, responsive UI** — labelled controls, keyboard-focus states,
@@ -49,7 +51,8 @@ explanations, the keyword analyzer, and the application tracker._
 - **React 18 + TypeScript** — typed, componentised UI
 - **Vite** — dev server and production build
 - **Tailwind CSS** — utility-first styling
-- **Vitest** — unit tests for the matching and keyword engines
+- **Vitest** — unit tests for the matching, keyword and Gemini engines (16 tests)
+- **Google Gemini API** — `gemini-2.5-flash` career coaching, bring-your-own-key
 - **localStorage** — client-side persistence, no backend required
 
 ## How to run
